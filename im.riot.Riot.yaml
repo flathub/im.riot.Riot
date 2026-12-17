@@ -64,8 +64,8 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://packages.element.io/desktop/install/linux/glibc-x86-64/element-desktop-1.12.37.tar.gz
-        sha256: fb4346fb26eabb7c14b1ac11917200c25425d4be95ea5a83c7f2ce1ae5a5a735
+        url: https://packages.element.io/desktop/install/linux/glibc-x86-64/element-desktop-1.12.38.tar.gz
+        sha256: f77e550fa20249f9ddca455d78bf57ff1ea5a67d269a0f9a06efbb3183ea1a7b
         x-checker-data:
           type: html
           url: https://packages.element.io/desktop/install/linux/glibc-x86-64/index.html
@@ -74,8 +74,8 @@ modules:
       - type: archive
         only-arches:
           - aarch64
-        url: https://packages.element.io/desktop/install/linux/glibc-aarch64/element-desktop-1.12.37-arm64.tar.gz
-        sha256: 8ae2ad550826f9855e14ddd4b43c3d3bcfde4206bf1f2f2e74d1163911d7e1aa
+        url: https://packages.element.io/desktop/install/linux/glibc-aarch64/element-desktop-1.12.38-arm64.tar.gz
+        sha256: 1f7a3cd866f5839af3de5adea0f7ef6283ae7449e2b94e4a5de1b10dce8b8d78
         x-checker-data:
           type: html
           url: https://packages.element.io/desktop/install/linux/glibc-aarch64/index.html
